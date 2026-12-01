@@ -1,0 +1,41 @@
+:root{
+  --purple:#3b0a7a; --purple-2:#5a14b0; --yellow:#ffd60a;
+  --bg:#faf8ff; --card:#ffffff; --ink:#1d1230; --muted:#5d5470; --line:#e6def5;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#150d24; --card:#1f1534; --ink:#f2ecff; --muted:#b9acd2; --line:#33264f; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--purple-2)}
+@media (prefers-color-scheme: dark){a{color:#c9a8ff}}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header.hero{background:linear-gradient(160deg,var(--purple),#24064d);color:#fff;padding:40px 0 48px;text-align:center}
+header.hero img{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+header.hero h1{margin:16px 0 6px;font-size:clamp(26px,6vw,38px);line-height:1.2}
+header.hero p{margin:0 auto;max-width:560px;color:#e8dcff;font-size:17px}
+.btns{margin-top:22px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn.primary{background:var(--yellow);color:#2a1a00}
+.btn.ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+main{padding:28px 0 8px}
+section{margin:0 0 30px}
+h2{font-size:22px;margin:0 0 12px;color:var(--purple)}
+@media (prefers-color-scheme: dark){h2{color:var(--yellow)}}
+h3{font-size:17px;margin:22px 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card strong{display:block;margin-bottom:2px}
+.card span{color:var(--muted);font-size:15px}
+ol.steps{padding-left:20px}
+ol.steps li{margin:8px 0}
+.note{background:var(--card);border-left:4px solid var(--yellow);padding:12px 14px;border-radius:8px}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 18px;margin:24px 0}
+.doc h1{font-size:28px;margin:0 0 4px;color:var(--purple)}
+@media (prefers-color-scheme: dark){.doc h1{color:var(--yellow)}}
+.doc ul{padding-left:20px}
+.doc li{margin:5px 0}
+.updated{color:var(--muted);margin:0 0 14px}
+.back{display:inline-block;margin:18px 0 0}
